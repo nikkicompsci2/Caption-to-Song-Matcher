@@ -1,5 +1,5 @@
 # Caption-to-Song Matcher
-[Try the Caption Song Matcher] (https://your-username.github.io/your-repo-name/).
+[Try the Caption Song Matcher] (https://nikkicompsci2.github.io/Caption-to-Song-Matcher/).
 A lightweight Python command-line tool that matches Instagram captions and optional genre preferences to tracks from a curated JSON music catalog.
 
 Built to explore how simple scripting and structured metadata can support social content, playlist curation, and artist marketing workflows—pairing everyday audience captions with the right track mood.
